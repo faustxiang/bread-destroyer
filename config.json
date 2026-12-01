@@ -1,0 +1,73 @@
+{
+  "catName": "面包",
+  "showLabel": false,
+  "speech": "",
+  "walkFrames": [
+    "bread_body.png"
+  ],
+  "bodyFrame": "bread_body.png",
+  "legs": [
+    {
+      "image": "bread_tail.png",
+      "pivot": [
+        0.795,
+        0.409
+      ],
+      "swing": 0.1,
+      "behind": true,
+      "kind": "tail"
+    },
+    {
+      "image": "bread_leg_c.png",
+      "pivot": [
+        0.6521,
+        0.7612
+      ],
+      "swing": 0.28,
+      "lift": 8,
+      "phase": -1,
+      "behind": true
+    },
+    {
+      "image": "bread_leg_a.png",
+      "pivot": [
+        0.2055,
+        0.7101
+      ],
+      "swing": 0.32,
+      "lift": 8,
+      "phase": 1
+    },
+    {
+      "image": "bread_leg_b.png",
+      "pivot": [
+        0.3841,
+        0.7385
+      ],
+      "swing": 0.3,
+      "lift": 10,
+      "phase": -1
+    },
+    {
+      "image": "bread_leg_d.png",
+      "pivot": [
+        0.8695,
+        0.8123
+      ],
+      "swing": 0.28,
+      "lift": 8,
+      "phase": 1
+    }
+  ],
+  "stride": 0.42,
+  "flip": true,
+  "spriteFacesLeft": true,
+  "catEmoji": "🐱",
+  "fireEmoji": "🔥",
+  "catSize": 200,
+  "mouthX": -0.4524,
+  "mouthY": 0.4433,
+  "fireLean": 0.12,
+  "walkSpeed": 200,
+  "fireSeconds": 2.2
+}
